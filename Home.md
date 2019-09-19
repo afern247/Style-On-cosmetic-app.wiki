@@ -1,1 +1,1 @@
-Welcome to the Style-On-cosmetic-app wiki!
+This will contain all the setup of the project
