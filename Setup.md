@@ -1,0 +1,1 @@
+Install cocoapods (install on web as draft) and then go to folder root and hit pod install
